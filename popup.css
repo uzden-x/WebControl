@@ -1,0 +1,297 @@
+:root {
+  color-scheme: light;
+  --bg: #eef3f8;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --blue: #2563eb;
+  --blue-dark: #1d4ed8;
+  --blue-soft: #eff6ff;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --ok: #047857;
+  --ok-soft: #ecfdf5;
+  --shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  width: 360px;
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
+}
+
+.app {
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border-radius: 13px;
+  background: linear-gradient(180deg, #3b82f6, #1d4ed8);
+  box-shadow: 0 8px 16px rgba(37, 99, 235, 0.28);
+}
+
+h1 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.subtitle,
+.hint,
+.count,
+.empty {
+  color: var(--muted);
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 13px;
+}
+
+section {
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+label {
+  display: block;
+  margin-bottom: 12px;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  outline: none;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus,
+select:focus {
+  border-color: #93c5fd;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.16);
+}
+
+.btn {
+  border: 0;
+  border-radius: 11px;
+  padding: 10px 14px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.btn-primary {
+  width: 100%;
+  background: var(--blue);
+  color: #fff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--blue-dark);
+}
+
+.btn-ghost {
+  width: 100%;
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+}
+
+.btn-ghost:hover:not(:disabled) {
+  background: #dbeafe;
+}
+
+.btn-danger {
+  flex: none;
+  padding: 6px 10px;
+  border-radius: 9px;
+  background: var(--danger-soft);
+  color: var(--danger);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #fee2e2;
+}
+
+.message {
+  margin: 0 0 12px;
+  padding: 9px 11px;
+  border-radius: 11px;
+  font-size: 13px;
+}
+
+.message.error {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.message.success {
+  background: var(--ok-soft);
+  color: var(--ok);
+}
+
+.hint {
+  margin: 10px 0 0;
+  font-size: 12px;
+}
+
+.add-row,
+.button-row {
+  display: flex;
+  gap: 8px;
+}
+
+.add-row input,
+.button-row .btn {
+  margin: 0;
+}
+
+.add-row input {
+  flex: 1;
+  min-width: 0;
+}
+
+.add-row .btn,
+.button-row .btn {
+  width: auto;
+  white-space: nowrap;
+}
+
+.count {
+  margin: 12px 0 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.list {
+  max-height: 220px;
+  margin-bottom: 12px;
+  overflow: auto;
+}
+
+.site {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 8px 8px 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.site.scheduled {
+  background: #f8fbff;
+  border-color: #bfdbfe;
+}
+
+.site.counting {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.site.counting .btn-small {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.btn-small {
+  width: auto;
+  padding: 6px 10px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.site-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+}
+
+.site-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.site-name {
+  display: block;
+  overflow: hidden;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.site-meta {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.empty {
+  margin: 0 0 8px;
+  padding: 18px 10px;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 13px;
+}
+
+#toggle-password {
+  margin-top: 0;
+}

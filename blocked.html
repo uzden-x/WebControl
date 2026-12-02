@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сайт заблокирован</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <main class="card">
+    <div class="badge" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="34" height="34" fill="none">
+        <rect x="4" y="10" width="16" height="10" rx="2.5" fill="#2563eb"/>
+        <path d="M8 10V8a4 4 0 0 1 8 0v2" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="12" cy="15" r="1.2" fill="#fff"/>
+      </svg>
+    </div>
+    <p class="brand">WebControl</p>
+    <h1>Доступ к этому сайту заблокирован</h1>
+    <p class="domain" id="domain" hidden></p>
+    <p class="url" id="url" hidden></p>
+    <p class="details" id="details">Этот адрес внесён в список блокировки.</p>
+    <button class="back" id="back" type="button">Вернуться назад</button>
+  </main>
+  <script src="blocked.js"></script>
+</body>
+</html>
